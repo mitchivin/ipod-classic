@@ -4,7 +4,7 @@ A click-wheel music player for the browser and a desktop widget for Windows.
 
 **[Download for Windows](https://github.com/mitchivin/ipod-classic/releases/latest) · [Open live demo](https://mitchivin.github.io/ipod-classic/) · [Explore in DoodleDev](https://doodledev.app/builds/#ipod-classic)**
 
-Current release: **0.0.29**. Free to use. Works on desktop and phone.
+Current release: **0.0.37**. Free to use. Works on desktop and phone.
 
 ![iPod Classic Now Playing](assets/ipod-classic-playing-device-1920x1080.webp)
 
@@ -50,10 +50,14 @@ This repository contains public product information and release downloads. The a
 ## Related
 
 - [DoodleDev](https://github.com/mitchivin/doodledev)
-- [iPod Original](https://github.com/mitchivin/ipod-original)
+- [PSP](https://github.com/mitchivin/psp)
+- [Game Boy](https://github.com/mitchivin/game-boy)
 - [Game Boy Color](https://github.com/mitchivin/game-boy-color)
+- [BUDDY](https://github.com/mitchivin/gbc-buddy)
+- [iPod Original](https://github.com/mitchivin/ipod-original)
 - [OP-XY](https://github.com/mitchivin/te-opxy)
 - [OP-1 Field](https://github.com/mitchivin/te-op1-field)
+- [Rugby 08](https://github.com/mitchivin/rugby08)
 - [Frostbolt Player](https://github.com/mitchivin/frostbolt-player)
 - [MitchIvin XP](https://mitchivin.com/)
 

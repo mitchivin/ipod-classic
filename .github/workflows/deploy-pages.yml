@@ -28,7 +28,7 @@ jobs:
           path: source
       - uses: actions/setup-node@v5
         with:
-          node-version: 22
+          node-version: 24
       # This log is public, so the build and packing print nothing about the source.
       - name: Build site
         working-directory: source
