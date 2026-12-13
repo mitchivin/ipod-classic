@@ -1,6 +1,6 @@
 name: Deploy iPod Classic
 
-# The site is built from the private mitchivindesign/ipod-classic source on each run.
+# The site is built from the private mitchivindesign/device-builds source, in its iPodClassic folder, on each run.
 # Nothing built is committed here. The private repo starts a run by moving the deploy tag.
 on:
   push:
@@ -22,16 +22,18 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          repository: mitchivindesign/ipod-classic
+          repository: mitchivindesign/device-builds
           ssh-key: ${{ secrets.SOURCE_SSH_KEY }}
           persist-credentials: false
           path: source
+          sparse-checkout: iPodClassic
+          filter: blob:none
       - uses: actions/setup-node@v5
         with:
           node-version: 24
       # This log is public, so the build and packing print nothing about the source.
       - name: Build site
-        working-directory: source
+        working-directory: source/iPodClassic
         run: |
           npm ci > /dev/null 2>&1 || { echo "Install failed."; exit 1; }
           npm run release:demo > /dev/null 2>&1 || { echo "Build failed."; exit 1; }
