@@ -6,7 +6,7 @@ A click-wheel music player for the browser and a desktop widget for Windows.
 
 Current release: **0.0.37**. Free to use. Works on desktop and phone.
 
-![iPod Classic Now Playing](assets/ipod-classic-playing-device-1920x1080.webp)
+![iPod Classic ready for your music, with No music yet on the screen](assets/ipod-classic-start-device-1920x1080.webp)
 
 ## Features
 
@@ -42,8 +42,8 @@ Current release: **0.0.37**. Free to use. Works on desktop and phone.
 ### Browser
 
 1. Open the [iPod Classic live demo](https://mitchivin.github.io/ipod-classic/).
-2. Browse the demo library and choose a track.
-3. Use the click wheel to control playback.
+2. Choose **Import Music** and pick songs from your computer or phone.
+3. Use the click wheel to browse and control playback.
 
 This repository contains public product information and release downloads. The application source is not published here.
 
